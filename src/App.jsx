@@ -12,7 +12,15 @@ import {
   Cpu,
   ArrowRight,
   Loader2,
+  ChevronDown,
+  ChevronUp,
 } from 'lucide-react';
+import {
+  HeroCanvas,
+  ProjectVisual,
+  TransformationSlider,
+  ActivityHeatmap,
+} from './components/Visuals.jsx';
 import {
   ARCHIVE_PROFILE,
   PROJECTS_2026,
@@ -46,6 +54,11 @@ export default function App() {
 
   // Time Capsule state
   const [capsuleOpen, setCapsuleOpen] = useState(false);
+  const [expandedProj, setExpandedProj] = useState({ fabrikaos: true });
+
+  const toggleProject = (id) => {
+    setExpandedProj((prev) => ({ ...prev, [id]: !prev[id] }));
+  };
 
   useEffect(() => {
     let active = true;
@@ -172,7 +185,8 @@ export default function App() {
 
       {/* Hero */}
       <header className="hero">
-        <div className="container">
+        <HeroCanvas />
+        <div className="container hero-content">
           <div className="hero-eyebrow mono">
             <Terminal size={13} /> 2026 DIGITAL TIME CAPSULE • BELGRADE, SERBIA
           </div>
@@ -204,8 +218,23 @@ export default function App() {
               </div>
             ))}
           </div>
+
+          <ActivityHeatmap />
         </div>
       </header>
+
+      {/* Interactive Before -> After 2026 Slider */}
+      <section id="transformation" style={{ paddingTop: 10 }}>
+        <div className="container">
+          <div className="sec-head">
+            <div>
+              <h2>2026 Transformation: Drag to Compare</h2>
+              <p>Slide left for January 2026 (paper factory era) — slide right for December 2026 (AI builder era).</p>
+            </div>
+          </div>
+          <TransformationSlider />
+        </div>
+      </section>
 
       {/* Projects Vault */}
       <section id="projects">
@@ -229,37 +258,52 @@ export default function App() {
           </div>
 
           <div className="proj-grid">
-            {filteredProjects.map((p) => (
-              <article className="proj-card" key={p.id} style={{ borderTop: `3px solid ${p.accent}` }}>
-                <div className="proj-top">
-                  <span className="proj-q mono">{p.quarter} • {p.category}</span>
-                  <div className="proj-links">
-                    <a href={p.liveUrl} target="_blank" rel="noreferrer">
-                      Live Demo <ExternalLink size={13} />
-                    </a>
-                    <a href={p.repoUrl} target="_blank" rel="noreferrer">
-                      Code <Github size={13} />
-                    </a>
+            {filteredProjects.map((p) => {
+              const isOpen = !!expandedProj[p.id];
+              return (
+                <article className="proj-card" key={p.id} style={{ borderTop: `3px solid ${p.accent}` }}>
+                  <ProjectVisual id={p.id} accent={p.accent} />
+                  <div className="proj-top">
+                    <span className="proj-q mono">{p.quarter} • {p.category}</span>
+                    <div className="proj-links">
+                      <a href={p.liveUrl} target="_blank" rel="noreferrer">
+                        Live Demo <ExternalLink size={13} />
+                      </a>
+                      <a href={p.repoUrl} target="_blank" rel="noreferrer">
+                        Code <Github size={13} />
+                      </a>
+                    </div>
                   </div>
-                </div>
-                <h3>{p.title}</h3>
-                <div className="proj-subtitle">{p.subtitle}</div>
-                <p className="proj-block">
-                  <strong>The Problem:</strong> {p.problem}
-                </p>
-                <p className="proj-block">
-                  <strong>What I Shipped:</strong> {p.shipped}
-                </p>
-                <div className="lesson-box">
-                  <strong>2026 Lesson:</strong> {p.lesson}
-                </div>
-                <div className="stack-row">
-                  {p.stack.map((t) => (
-                    <span className="stack-tag mono" key={t}>{t}</span>
-                  ))}
-                </div>
-              </article>
-            ))}
+                  <h3>{p.title}</h3>
+                  <div className="proj-subtitle">{p.subtitle}</div>
+                  <div className="stack-row" style={{ marginTop: 0 }}>
+                    {p.stack.map((t) => (
+                      <span className="stack-tag mono" key={t}>{t}</span>
+                    ))}
+                  </div>
+                  <button className="expand-btn mono" onClick={() => toggleProject(p.id)}>
+                    {isOpen ? (
+                      <>Hide Story <ChevronUp size={14} /></>
+                    ) : (
+                      <>Inspect Story &amp; Lesson <ChevronDown size={14} /></>
+                    )}
+                  </button>
+                  {isOpen && (
+                    <div className="proj-story">
+                      <p className="proj-block">
+                        <strong>The Problem:</strong> {p.problem}
+                      </p>
+                      <p className="proj-block">
+                        <strong>What I Shipped:</strong> {p.shipped}
+                      </p>
+                      <div className="lesson-box">
+                        <strong>2026 Lesson:</strong> {p.lesson}
+                      </div>
+                    </div>
+                  )}
+                </article>
+              );
+            })}
           </div>
         </div>
       </section>
