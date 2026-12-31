@@ -201,6 +201,12 @@ body {
 
 .slider-after {
   background: linear-gradient(135deg, #071b2e 0%, #11183a 100%);
+  align-items: flex-end;
+  text-align: right;
+}
+
+.slider-after ul {
+  align-items: flex-end;
 }
 
 .slider-before {

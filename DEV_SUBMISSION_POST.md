@@ -28,15 +28,16 @@ Visitors can filter all 6 projects, explore my live GitHub language footprint, u
 - **Public GitHub Repository:** `https://github.com/bojankenobi/bojan-2026-archive` *(replace if you choose a different repo name)*
 
 ## How I Built It
-- **Frontend:** React 18 + Vite with a custom industrial-blueprint-to-AI-cyan visual theme (amber representing the factory floor transitioning into electric cyan for AI & software).
+- **Visual-First Interactive Frontend:** React 18 + Vite designed around an industrial-amber-to-AI-cyan visual narrative:
+  - **Interactive Particle Canvas:** 60fps mouse-reactive constellation shifting from warm factory amber on the left to electric AI cyan on the right.
+  - **52-Week 2026 Shipping Heatmap:** Interactive quarterly momentum bar highlighting what shipped each quarter.
+  - **Draggable Before/After 2026 Transformation Slider:** Tactile split-screen slider comparing *Jan 2026 ("The Stone Age": paper work orders & manual sheets)* vs. *Dec 2026 ("AI Builder Era")*.
+  - **Custom Animated SVG Project Previews:** Visual-first cards (live production flow for FabrikaOS, CAD blueprint for L-DieCut, radar sweep for JobRadar, arcade leaderboard for OVERCLOCK) with expandable story deep-dives.
 - **Live GitHub Telemetry:** Fetches real-time public repository stats and language distribution from `api.github.com/users/bojankenobi`.
-- **Google AI Integration (`Best Use of Google AI`):**
-  - Implemented a lightweight **Vercel Serverless Function** (`/api/gemini.js`) calling **`gemini-2.5-flash`** so the `GEMINI_API_KEY` stays completely server-side.
-  - Strictly grounds Gemini responses in my structured 2026 archive JSON (preventing hallucinations) across **3 interactive modes**:
-    1. **Ask My 2026 Archive** — Custom Q&A about any project, stack decision, or lesson learned.
-    2. **Perspective Lens** — Dynamically synthesizes my 2026 archive for a *Hiring Manager/CTO*, a *Fellow Indie Builder*, or *Future Bojan (Dec 2027)*.
-    3. **2027 Mission Generator** — Synthesizes my 2026 lessons into a concrete 3-step 2027 roadmap.
-  - Includes a clean graceful preview fallback when run locally without an API key.
+- **Hardened Google AI Integration (`Best Use of Google AI`):**
+  - Lightweight **Vercel Serverless Function** (`/api/gemini.js`) calling **`gemini-2.5-flash`** so `GEMINI_API_KEY` stays server-side.
+  - **4 Production Security Guardrails:** immutable server-side archive context (ignores client-injected context), strict topic-lock & anti-prompt-injection instructions, per-IP sliding-window rate limiting (10 req / 10 min) + input/token caps, and Origin validation.
+  - **3 Interactive Modes:** *Ask My 2026 Archive*, *Perspective Lens* (Hiring Manager / Indie Builder / Future Bojan 2027), and *2027 Roadmap Generator*, with graceful preview fallback when run locally without an API key.
 
 ## Prize Categories
 - **Best Use of Google AI** — Uses **Gemini 2.5 Flash** via a secure serverless proxy (`api/gemini.js`) to turn a static year-in-review into a grounded, conversational archive, multi-perspective reflector, and 2027 roadmap synthesizer.
