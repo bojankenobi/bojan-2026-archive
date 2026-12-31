@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body {
+    width: 1000px;
+    height: 420px;
+    overflow: hidden;
+    font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Arial, sans-serif;
+    background: #070b14;
+    background-image:
+      radial-gradient(circle at 18% 25%, rgba(245, 158, 11, 0.24), transparent 44%),
+      radial-gradient(circle at 84% 72%, rgba(56, 189, 248, 0.28), transparent 48%),
+      linear-gradient(rgba(148, 163, 184, 0.06) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(148, 163, 184, 0.06) 1px, transparent 1px);
+    background-size: 100% 100%, 100% 100%, 28px 28px, 28px 28px;
+    color: #f8fafc;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 40px 54px;
+    position: relative;
+  }
+  .left {
+    max-width: 600px;
+    z-index: 2;
+  }
+  .eyebrow {
+    display: inline-block;
+    font-family: Consolas, monospace;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: #fbbf24;
+    background: rgba(245, 158, 11, 0.14);
+    border: 1px solid rgba(245, 158, 11, 0.45);
+    padding: 5px 14px;
+    border-radius: 99px;
+    margin-bottom: 18px;
+  }
+  h1 {
+    font-size: 44px;
+    font-weight: 800;
+    line-height: 1.08;
+    letter-spacing: -0.8px;
+    margin-bottom: 14px;
+  }
+  .grad {
+    background: linear-gradient(90deg, #fbbf24 0%, #38bdf8 60%, #a78bfa 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+  .sub {
+    font-size: 17px;
+    color: #cbd5e1;
+    line-height: 1.45;
+    margin-bottom: 22px;
+  }
+  .pills {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .pill {
+    font-family: Consolas, monospace;
+    font-size: 12.5px;
+    font-weight: 700;
+    padding: 6px 13px;
+    border-radius: 8px;
+    background: rgba(15, 23, 42, 0.85);
+    border: 1px solid rgba(56, 189, 248, 0.4);
+    color: #bae6fd;
+  }
+  .right {
+    width: 300px;
+    background: rgba(14, 21, 38, 0.92);
+    border: 1px solid rgba(56, 189, 248, 0.35);
+    border-top: 3px solid #38bdf8;
+    border-radius: 16px;
+    padding: 20px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+    z-index: 2;
+  }
+  .r-head {
+    font-family: Consolas, monospace;
+    font-size: 11.5px;
+    color: #38bdf8;
+    font-weight: 700;
+    margin-bottom: 12px;
+    letter-spacing: 0.6px;
+  }
+  .r-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 10px;
+    border-radius: 8px;
+    background: rgba(30, 41, 59, 0.65);
+    border: 1px solid rgba(148, 163, 184, 0.14);
+    margin-bottom: 8px;
+    font-size: 13px;
+    font-weight: 700;
+  }
+  .r-item span:last-child {
+    font-family: Consolas, monospace;
+    font-size: 11px;
+    color: #fde68a;
+  }
+  .r-foot {
+    margin-top: 10px;
+    padding-top: 10px;
+    border-top: 1px solid rgba(148, 163, 184, 0.18);
+    font-family: Consolas, monospace;
+    font-size: 11.5px;
+    color: #94a3b8;
+    display: flex;
+    justify-content: space-between;
+  }
+</style>
+</head>
+<body>
+  <div class="left">
+    <div class="eyebrow">DEV NEW YEAR CHALLENGE 2026 • GOOGLE AI</div>
+    <h1>From the <span class="grad">Factory Floor</span><br/>to 7 Live AI &amp; Web Apps.</h1>
+    <div class="sub">My 2026 Builder Archive &amp; Time Capsule — powered by <strong>Gemini 2.5 Flash</strong>.</div>
+    <div class="pills">
+      <div class="pill">Gemini 2.5 Flash</div>
+      <div class="pill">React + Vite</div>
+      <div class="pill">Before/After Slider</div>
+      <div class="pill">Live GitHub API</div>
+    </div>
+  </div>
+  <div class="right">
+    <div class="r-head">2026 SHIPPED VAULT // 7 APPS</div>
+    <div class="r-item"><span>FabrikaOS ERP</span><span>NeonDB / Py</span></div>
+    <div class="r-item"><span>L-DieCut Studio</span><span>React / CAD</span></div>
+    <div class="r-item"><span>OVERCLOCK + Slot PWA</span><span>TS / Redis</span></div>
+    <div class="r-item"><span>JobRadar AI</span><span>Gemini API</span></div>
+    <div class="r-item"><span>bojanpejic.com</span><span>Official Hub</span></div>
+    <div class="r-foot"><span>Bojan Pejić</span><span>2026 → 2027</span></div>
+  </div>
+</body>
+</html>

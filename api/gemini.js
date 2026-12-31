@@ -8,13 +8,13 @@
 const SERVER_ARCHIVE_CONTEXT = JSON.stringify({
   name: 'Bojan Pejić',
   location: 'Belgrade, Serbia',
-  background: '10+ years managing printing, packaging, and manufacturing operations; Graphic Technology degree; Google Project Management, IBM Enterprise Design Thinking, IBM Python for Data Science.',
+  background: '10+ years managing printing, packaging, and manufacturing operations; Graphic Technology degree; Google Project Management, IBM Enterprise Design Thinking, IBM Python for Data Science. Built 7 live products across 2026 using Google Gemini models (including Gemini Pro 3.1, Flash 3.5/3.8, Hydrogen, Neon) while this archive app runs live on Gemini 2.5 Flash API.',
   projects_2026: [
     {
       title: 'FabrikaOS',
       url: 'https://fabrikaos.vercel.app/',
       repo: 'https://github.com/bojankenobi/fabrikaos',
-      summary: 'Modular production planning & ERP for cosmetics/chemical manufacturing (shampoos, conditioners, peroxide, alcohol): product/raw/semi-finished catalog, work orders with auto-generated material requisitions, barrel tracking, production statistics, and inventory counts.',
+      summary: 'Modular production planning & ERP powered by NeonDB (Serverless Postgres) for cosmetics/chemical manufacturing (shampoos, conditioners, peroxide, alcohol): product/raw/semi-finished catalog, work orders with auto-generated material requisitions, barrel tracking, production statistics, and inventory counts.',
     },
     {
       title: 'L-DieCut Studio',
@@ -39,6 +39,12 @@ const SERVER_ARCHIVE_CONTEXT = JSON.stringify({
     {
       title: 'JobRadar AI',
       summary: 'Zero-cost scheduled Python + Gemini 2.5 Flash + Gmail IMAP pipeline with deterministic pre-filtering, JSON guardrails, and an interactive self-contained browser dashboard.',
+    },
+    {
+      title: 'bojanpejic.com',
+      url: 'https://bojanpejic.com',
+      repo: 'https://github.com/bojankenobi/bojanpejic',
+      summary: 'Official personal portfolio and builder hub launched in 2026 and freshly updated on Dec 31, 2026, showcasing all live demos, GitHub repos, and operational + AI experience.',
     },
   ],
   goals_2027: [

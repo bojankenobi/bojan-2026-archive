@@ -127,7 +127,7 @@ export function ProjectVisual({ id, accent }) {
             { x: 58, lbl: 'ORDER', sub: '#WO-2026' },
             { x: 140, lbl: 'AUTO-REQ', sub: 'BOM Sync' },
             { x: 222, lbl: 'BARRELS', sub: 'Batch ID' },
-            { x: 302, lbl: 'STOCK', sub: 'Live KPI' },
+            { x: 302, lbl: 'NEONDB', sub: 'Postgres' },
           ].map((n) => (
             <g key={n.lbl}>
               <rect x={n.x - 32} y="36" width="64" height="44" rx="8" fill="#0b1222" stroke="#f59e0b" strokeWidth="1.4" />
@@ -240,6 +240,24 @@ export function ProjectVisual({ id, accent }) {
           <text x="276" y="70" textAnchor="middle" fill="#fbcfe8" fontSize="8.5" fontWeight="700" fontFamily="JetBrains Mono">MAJOR: 28,400</text>
           <rect x="212" y="81" width="128" height="19" rx="5" fill="rgba(56,189,248,0.14)" stroke="#38bdf8" strokeWidth="1" />
           <text x="276" y="94" textAnchor="middle" fill="#bae6fd" fontSize="8.5" fontWeight="700" fontFamily="JetBrains Mono">RNG VERIFIED ✓</text>
+        </svg>
+      );
+
+    case 'bojanpejic':
+      return (
+        <svg viewBox="0 0 360 118" className="proj-svg">
+          <rect width="360" height="118" rx="10" fill="#0d1126" />
+          <text x="16" y="20" fill="#a5b4fc" fontSize="9" fontWeight="700" fontFamily="JetBrains Mono">BOJANPEJIC.COM // OFFICIAL HUB</text>
+          <rect x="20" y="30" width="320" height="74" rx="8" fill="#131a36" stroke="#818cf8" strokeWidth="1.2" />
+          <circle cx="34" cy="42" r="3" fill="#ef4444" />
+          <circle cx="44" cy="42" r="3" fill="#f59e0b" />
+          <circle cx="54" cy="42" r="3" fill="#22c55e" />
+          <text x="72" y="45" fill="#94a3b8" fontSize="8.5" fontFamily="JetBrains Mono">https://bojanpejic.com</text>
+          <line x1="20" y1="53" x2="340" y2="53" stroke="rgba(129,140,248,0.25)" strokeWidth="1" />
+          <text x="34" y="72" fill="#ffffff" fontSize="12" fontWeight="800" fontFamily="Inter">Bojan Pejić — Builder &amp; Ops</text>
+          <text x="34" y="88" fill="#c7d2fe" fontSize="8.5" fontFamily="JetBrains Mono">7 LIVE PROJECTS • UPDATED DEC 31, 2026</text>
+          <rect x="260" y="65" width="66" height="24" rx="5" fill="rgba(129,140,248,0.22)" stroke="#818cf8" strokeWidth="1" />
+          <text x="293" y="80" textAnchor="middle" fill="#e0e7ff" fontSize="8.5" fontWeight="700" fontFamily="JetBrains Mono">LIVE ↗</text>
         </svg>
       );
 

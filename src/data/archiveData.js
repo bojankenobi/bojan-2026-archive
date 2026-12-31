@@ -2,18 +2,18 @@ export const ARCHIVE_PROFILE = {
   name: 'Bojan Pejić',
   githubUsername: 'bojankenobi',
   location: 'Belgrade, Serbia',
-  tagline: 'From Paper Work Orders on the Factory Floor to Shipping 6 Live Software & AI Products in 2026',
+  tagline: 'From Paper Work Orders on the Factory Floor to Shipping 7 Live Software & AI Products in 2026',
   story:
-    'After 10+ years managing printing, packaging, and manufacturing operations, I refused to accept "this is how we have always done it." In 2026, I paired real-world operational scars with Google Gemini and modern web tooling—turning paper-era factory bottlenecks into live, deployed software.',
+    'After 10+ years managing printing, packaging, and manufacturing operations, I refused to accept "this is how we have always done it." Throughout 2026, I paired real-world operational scars with Google Gemini models and modern cloud tooling (NeonDB, React, Python, Vercel)—turning paper-era factory bottlenecks into 7 live, deployed products.',
   links: {
     portfolio: 'https://bojanpejic.com',
     github: 'https://github.com/bojankenobi',
     linkedin: 'https://www.linkedin.com/in/bojanpejic86/',
   },
   stats: [
-    { label: 'Shipped Products in 2026', value: '6', sub: 'Live web, ERP, CAD, Game & AI tools' },
+    { label: 'Shipped Products in 2026', value: '7', sub: 'FabrikaOS, CAD, Portfolio, Games & AI' },
     { label: 'Industry Background', value: '10+ yrs', sub: 'Operations, packaging & production' },
-    { label: 'Core AI Partner', value: 'Gemini', sub: '2+ yrs daily building & automation' },
+    { label: 'Core AI Partner', value: 'Gemini', sub: 'Built across 2026 Gemini generations' },
     { label: 'Paper Processes Replaced', value: '100%', sub: 'Orders, requisitions, die-cuts & tracking' },
   ],
 };
@@ -28,7 +28,7 @@ export const PROJECTS_2026 = [
     accent: '#f59e0b',
     liveUrl: 'https://fabrikaos.vercel.app/',
     repoUrl: 'https://github.com/bojankenobi/fabrikaos',
-    stack: ['Python', 'SQL / SQLite', 'Production Planning', 'Automated Requisitions', 'Inventory'],
+    stack: ['NeonDB (Postgres)', 'Python', 'Production Planning', 'Auto-Requisitions', 'Vercel'],
     problem:
       'Cosmetics & chemical manufacturing (shampoos, conditioners, peroxide, alcohol) was stuck in the "stone age"—paper work orders, manual material requisitions, untracked barrels, and painful inventory counts.',
     shipped:
@@ -120,6 +120,23 @@ export const PROJECTS_2026 = [
       'A zero-cost scheduled Python automation pipeline that pulls Remote EU APIs and Gmail alerts every morning at 09:00, scores fit with deterministic disqualifiers, tailors CVs via Gemini JSON guardrails, and renders a sleek interactive browser dashboard.',
     lesson:
       'The best AI workflows combine deterministic rules (fast, predictable, $0) with LLMs only where judgment and personalization truly matter.',
+  },
+  {
+    id: 'bojanpejic',
+    quarter: 'Q4 2026',
+    title: 'bojanpejic.com',
+    subtitle: 'Official Personal Portfolio & Builder Hub',
+    category: 'AI & Automation',
+    accent: '#818cf8',
+    liveUrl: 'https://bojanpejic.com',
+    repoUrl: 'https://github.com/bojankenobi/bojanpejic',
+    stack: ['Web', 'Portfolio Architecture', 'Live Demos', 'Vercel', 'Updated Dec 31, 2026'],
+    problem:
+      'After shipping half a dozen real tools across different domains (ERP, CAD, games, AI), my work needed one clean, official home to share with engineers, founders, and hiring teams.',
+    shipped:
+      'Launched and continuously refined my official personal website bojanpejic.com—bringing together my story, live demos, GitHub repositories, and 2026 milestones in one fast hub (freshly updated on Dec 31, 2026).',
+    lesson:
+      'Shipping in public matters just as much as writing the code—having a live home for your work turns side projects into real opportunities.',
   },
 ];
 

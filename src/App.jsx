@@ -193,7 +193,7 @@ export default function App() {
           <h1>
             From the <span className="grad-text">Factory Floor</span>
             <br />
-            to Shipping 6 AI &amp; Web Products.
+            to Shipping 7 AI &amp; Web Products.
           </h1>
           <p className="hero-sub">{ARCHIVE_PROFILE.story}</p>
 
@@ -202,7 +202,7 @@ export default function App() {
               <Sparkles size={16} /> Ask My 2026 Archive (Gemini AI)
             </a>
             <a href="#projects" className="btn btn-ghost">
-              <Layers size={16} /> Explore 6 Shipped Projects
+              <Layers size={16} /> Explore 7 Shipped Projects
             </a>
             <a href={ARCHIVE_PROFILE.links.github} target="_blank" rel="noreferrer" className="btn btn-ghost">
               <Github size={16} /> github.com/bojankenobi
