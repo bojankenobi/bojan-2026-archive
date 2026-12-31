@@ -337,6 +337,7 @@ export default function App() {
                 >
                   <input
                     className="ai-input"
+                    maxLength={180}
                     value={question}
                     onChange={(e) => setQuestion(e.target.value)}
                     placeholder="Ask anything about Bojan's 2026 projects, stack, or lessons..."
